@@ -1,0 +1,2 @@
+POST http://localhost:8081/events/1/register
+authorization:
